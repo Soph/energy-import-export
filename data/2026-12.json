@@ -249,8 +249,8 @@
    "flows": "scheduled",
    "step_minutes": 15.0,
    "price_de_mean": 558.05,
-   "load_gw": 65.99,
-   "residual_gw": 60.83,
+   "load_gw": 66.48,
+   "residual_gw": 61.48,
    "import_gwh": 347.92,
    "export_gwh": 111.96,
    "net_import_gwh": 235.96,
@@ -354,14 +354,135 @@
      "mean_spread": 285.64
     }
    },
-   "solar_gwh": 129.52,
-   "solar_mv": 686.39,
-   "wind_onshore_gwh": 264.01,
-   "wind_onshore_mv": 404.47,
+   "solar_gwh": 130.11,
+   "solar_mv": 686.55,
+   "wind_onshore_gwh": 265.75,
+   "wind_onshore_mv": 406.56,
    "wind_offshore_gwh": 84.08,
    "wind_offshore_mv": 418.45,
    "wind_forecast_gwh": 109.96,
-   "wind_actual_gwh": 87.02,
+   "wind_actual_gwh": 87.46,
+   "negative_price_hours": 0.0
+  },
+  {
+   "date": "2026-12-04",
+   "source": "smard",
+   "flows": "scheduled",
+   "step_minutes": 15.0,
+   "price_de_mean": 490.98,
+   "load_gw": 65.74,
+   "residual_gw": 62.3,
+   "import_gwh": 410.92,
+   "export_gwh": 139.89,
+   "net_import_gwh": 271.03,
+   "transit_gwh": 139.89,
+   "stayed_gwh": 271.03,
+   "from_de_plants_gwh": 0.0,
+   "imp_px_own": 506.94,
+   "exp_px_own": null,
+   "imp_px_de": 504.64,
+   "exp_px_de": 500.19,
+   "bal_de_keur": -137398.0,
+   "bal_zonal_keur": -111095.3,
+   "rent_keur": 25264.0,
+   "borders": {
+    "AT": {
+     "import_gwh": 0.03,
+     "export_gwh": 47.0,
+     "net_import_gwh": -46.97,
+     "bal_de_keur": 22214.7,
+     "rent_keur": 97.4,
+     "mean_spread": 0.48
+    },
+    "BE": {
+     "import_gwh": 27.01,
+     "export_gwh": 4.49,
+     "net_import_gwh": 22.52,
+     "bal_de_keur": -11194.2,
+     "rent_keur": 1022.9,
+     "mean_spread": 43.19
+    },
+    "CH": {
+     "import_gwh": 65.12,
+     "export_gwh": 1.75,
+     "net_import_gwh": 63.37,
+     "bal_de_keur": -37038.2,
+     "rent_keur": 7105.1,
+     "mean_spread": 77.2
+    },
+    "CZ": {
+     "import_gwh": 4.24,
+     "export_gwh": 32.04,
+     "net_import_gwh": -27.8,
+     "bal_de_keur": 13636.8,
+     "rent_keur": -100.2,
+     "mean_spread": 3.91
+    },
+    "DK_1": {
+     "import_gwh": 46.65,
+     "export_gwh": 7.84,
+     "net_import_gwh": 38.81,
+     "bal_de_keur": -17318.3,
+     "rent_keur": 153.5,
+     "mean_spread": 2.33
+    },
+    "DK_2": {
+     "import_gwh": 11.06,
+     "export_gwh": 6.36,
+     "net_import_gwh": 4.7,
+     "bal_de_keur": -1245.3,
+     "rent_keur": 25.9,
+     "mean_spread": 2.53
+    },
+    "FR": {
+     "import_gwh": 111.26,
+     "export_gwh": 0.0,
+     "net_import_gwh": 111.26,
+     "bal_de_keur": -58139.6,
+     "rent_keur": 12266.2,
+     "mean_spread": 94.44
+    },
+    "NL": {
+     "import_gwh": 107.75,
+     "export_gwh": 5.63,
+     "net_import_gwh": 102.13,
+     "bal_de_keur": -48472.8,
+     "rent_keur": 1587.5,
+     "mean_spread": 15.0
+    },
+    "NO_2": {
+     "import_gwh": 33.82,
+     "export_gwh": 0.59,
+     "net_import_gwh": 33.23,
+     "bal_de_keur": -16251.8,
+     "rent_keur": 3679.8,
+     "mean_spread": 110.96
+    },
+    "PL": {
+     "import_gwh": 3.26,
+     "export_gwh": 34.17,
+     "net_import_gwh": -30.91,
+     "bal_de_keur": 16747.4,
+     "rent_keur": -588.0,
+     "mean_spread": 29.07
+    },
+    "SE_4": {
+     "import_gwh": 0.71,
+     "export_gwh": 0.02,
+     "net_import_gwh": 0.69,
+     "bal_de_keur": -336.7,
+     "rent_keur": 13.9,
+     "mean_spread": 6.31
+    }
+   },
+   "solar_gwh": 118.05,
+   "solar_mv": 611.94,
+   "wind_onshore_gwh": 150.34,
+   "wind_onshore_mv": 474.77,
+   "wind_offshore_gwh": 61.8,
+   "wind_offshore_mv": 510.5,
+   "wind_forecast_gwh": 67.96,
+   "wind_actual_gwh": 53.04,
    "negative_price_hours": 0.0
   }
  ]
