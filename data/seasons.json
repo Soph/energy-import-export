@@ -2,7 +2,7 @@
  "note": "One row per complete calendar month. price_gap is the volume-weighted day-ahead price in importing hours minus exporting hours, on the transit-free basis. day_ahead_mean is the mean of daily means, so every day counts equally. solar_vs_market is solar's generation-weighted capture price against that mean -- negative is the cannibalisation discount. Positive net_import_gwh means Germany was a net importer.",
  "source": "Bundesnetzagentur | SMARD.de",
  "licence": "CC BY 4.0",
- "generated_at": "2026-12-31T07:19:34+01:00",
+ "generated_at": "2027-01-01T07:20:21+01:00",
  "months": [
   {
    "month": "2019-01",
@@ -2377,6 +2377,31 @@
    "w_exp_de": 1251228.3,
    "w_imp_own": 494520.8,
    "w_exp_own": 369505.7,
+   "step_minutes": 15.0
+  },
+  {
+   "month": "2026-12",
+   "days": 31,
+   "price_gap": 214.6,
+   "px_importing": 324.7,
+   "px_exporting": 110.1,
+   "net_import_gwh": -1400.0,
+   "day_ahead_mean": 186.9,
+   "solar_mv": 217.2,
+   "solar_vs_market": 30.3,
+   "rent_meur": 294.9,
+   "bal_keur": -303715.9,
+   "rent_keur": 294877.0,
+   "import_gwh": 5370.8,
+   "export_gwh": 6770.4,
+   "transit_gwh": 3237.0,
+   "stayed_gwh": 2133.8,
+   "from_de_plants_gwh": 3533.3,
+   "load_gwh": 42899.5,
+   "w_imp_de": 1365793.2,
+   "w_exp_de": 1062070.7,
+   "w_imp_own": 692913.0,
+   "w_exp_own": 389192.9,
    "step_minutes": 15.0
   }
  ]
