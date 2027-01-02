@@ -1,0 +1,45 @@
+{
+ "month": "2027-01",
+ "days": [
+  {
+   "date": "2027-01-01",
+   "source": "smard",
+   "flows": "scheduled",
+   "step_minutes": 15.0,
+   "price_de_mean": 44.78,
+   "load_gw": null,
+   "residual_gw": null,
+   "import_gwh": 7.0,
+   "export_gwh": 13.52,
+   "net_import_gwh": -6.52,
+   "transit_gwh": 0.0,
+   "stayed_gwh": 7.0,
+   "from_de_plants_gwh": 13.52,
+   "imp_px_own": 101.38,
+   "exp_px_own": 3.51,
+   "imp_px_de": 101.38,
+   "exp_px_de": 3.51,
+   "bal_de_keur": -662.3,
+   "bal_zonal_keur": -677.1,
+   "rent_keur": 362.3,
+   "borders": {
+    "AT": {
+     "import_gwh": 0.0,
+     "export_gwh": 0.0,
+     "net_import_gwh": 0.0,
+     "bal_de_keur": 0.0,
+     "rent_keur": 0.0,
+     "mean_spread": -14.49
+    },
+    "PL": {
+     "import_gwh": 7.0,
+     "export_gwh": 13.52,
+     "net_import_gwh": -6.52,
+     "bal_de_keur": -662.3,
+     "rent_keur": 362.3,
+     "mean_spread": -13.59
+    }
+   }
+  }
+ ]
+}
